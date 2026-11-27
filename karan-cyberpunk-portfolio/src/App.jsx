@@ -225,6 +225,8 @@ function TechMarquee() {
     "JAVA",
     "SPRING BOOT",
     "HIBERNATE",
+    "Spring MVC",
+    "ORM",
     "SPRING SECURITY",
     "JWT",
     "REACT.JS",
